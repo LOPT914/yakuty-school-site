@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Якуты (саха) — школьный проект: Новый год, обычаи и культура</title>
+  <meta name="description" content="Учебный сайт о якутах (саха) в чёрном минималистичном стиле: шалаши и ураса, Новый год, обычаи, культура, эпос Олонхо, история, природа Якутии и викторина.">
+  <meta name="keywords" content="якуты, саха, Якутия, Республика Саха, Новый год, Ысыах, обычаи, культура, Олонхо, школьный проект">
+  <meta name="author" content="Школьный проект">
+  <meta name="theme-color" content="#050507">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:title" content="Якуты (саха) — школьный проект">
+  <meta property="og:description" content="Новый год, обычаи и культура народа саха: интерактивный учебный сайт.">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к основному содержанию</a>
+
+  <!-- Общий символ шалаша (урасы) для первого экрана -->
+  <svg class="svg-defs" aria-hidden="true" focusable="false" width="0" height="0">
+    <defs>
+      <symbol id="hut" viewBox="0 0 100 100">
+        <path d="M50 12 L94 90 Q50 97 6 90 Z" fill="currentColor"/>
+        <path d="M50 90 L42 90 L50 63 L58 90 Z" fill="#050507"/>
+        <path d="M43 13 L57 1 M57 13 L43 1" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+        <path d="M22 68 Q50 74 78 68 M32 47 Q50 52 68 47" stroke="#050507" stroke-width="1.8" fill="none" opacity=".55"/>
+      </symbol>
+    </defs>
+  </svg>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Якуты (саха) — на главную">
+        <svg class="brand-icon" viewBox="0 0 48 48" aria-hidden="true" focusable="false">
+          <path d="M24 9 L43 40 Q24 45 5 40 Z" fill="currentColor"/>
+          <path d="M24 40 L20 40 L24 26 L28 40 Z" fill="#050507"/>
+          <path d="M20 11 L28 3 M28 11 L20 3" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+        </svg>
+        <span class="brand-text">САХА <small>якуты</small></span>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Открыть меню">
+        <span></span><span></span>
+      </button>
+
+      <nav id="primary-nav" class="primary-nav" aria-label="Основная навигация">
+        <ul>
+          <li><a href="#culture">Темы</a></li>
+          <li><a href="#about">О народе</a></li>
+          <li><a href="#history">История</a></li>
+          <li><a href="#life">Быт</a></li>
+          <li><a href="#nature">Природа</a></li>
+          <li><a href="#quiz">Викторина</a></li>
+        </ul>
+      </nav>
+
+      <a class="pill-btn" href="#quiz">Проверить себя</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <!-- Россыпь шалашей вместо ромашек -->
+      <div class="hut-field" aria-hidden="true">
+        <svg class="hut-scatter" viewBox="0 0 1200 420" preserveAspectRatio="xMidYMax slice">
+          <g fill="#ffffff">
+            <use href="#hut" x="30" y="18" width="14" height="14" opacity=".18"/>
+            <use href="#hut" x="145" y="42" width="10" height="10" opacity=".14"/>
+            <use href="#hut" x="268" y="10" width="12" height="12" opacity=".16"/>
+            <use href="#hut" x="392" y="55" width="16" height="16" opacity=".2"/>
+            <use href="#hut" x="520" y="26" width="9" height="9" opacity=".13"/>
+            <use href="#hut" x="650" y="48" width="13" height="13" opacity=".18"/>
+            <use href="#hut" x="784" y="14" width="11" height="11" opacity=".15"/>
+            <use href="#hut" x="910" y="60" width="15" height="15" opacity=".2"/>
+            <use href="#hut" x="1040" y="24" width="10" height="10" opacity=".14"/>
+            <use href="#hut" x="1150" y="46" width="13" height="13" opacity=".17"/>
+            <use href="#hut" x="76" y="96" width="20" height="20" opacity=".26"/>
+            <use href="#hut" x="212" y="120" width="14" height="14" opacity=".22"/>
+            <use href="#hut" x="330" y="88" width="24" height="24" opacity=".3"/>
+            <use href="#hut" x="470" y="132" width="16" height="16" opacity=".24"/>
+            <use href="#hut" x="602" y="100" width="22" height="22" opacity=".28"/>
+            <use href="#hut" x="730" y="140" width="14" height="14" opacity=".22"/>
+            <use href="#hut" x="862" y="92" width="26" height="26" opacity=".32"/>
+            <use href="#hut" x="995" y="128" width="17" height="17" opacity=".24"/>
+            <use href="#hut" x="1120" y="98" width="21" height="21" opacity=".27"/>
+            <use href="#hut" x="18" y="186" width="30" height="30" opacity=".38"/>
+            <use href="#hut" x="150" y="210" width="22" height="22" opacity=".32"/>
+            <use href="#hut" x="280" y="178" width="34" height="34" opacity=".44"/>
+            <use href="#hut" x="420" y="224" width="24" height="24" opacity=".34"/>
+            <use href="#hut" x="548" y="190" width="32" height="32" opacity=".42"/>
+            <use href="#hut" x="690" y="228" width="20" height="20" opacity=".3"/>
+            <use href="#hut" x="810" y="182" width="36" height="36" opacity=".46"/>
+            <use href="#hut" x="950" y="216" width="26" height="26" opacity=".36"/>
+            <use href="#hut" x="1080" y="180" width="33" height="33" opacity=".42"/>
+            <use href="#hut" x="60" y="278" width="44" height="44" opacity=".6"/>
+            <use href="#hut" x="210" y="300" width="34" height="34" opacity=".5"/>
+            <use href="#hut" x="352" y="272" width="50" height="50" opacity=".68"/>
+            <use href="#hut" x="505" y="308" width="38" height="38" opacity=".54"/>
+            <use href="#hut" x="645" y="276" width="48" height="48" opacity=".66"/>
+            <use href="#hut" x="790" y="306" width="36" height="36" opacity=".52"/>
+            <use href="#hut" x="925" y="270" width="52" height="52" opacity=".7"/>
+            <use href="#hut" x="1075" y="298" width="40" height="40" opacity=".56"/>
+            <use href="#hut" x="10" y="352" width="66" height="66" opacity=".85"/>
+            <use href="#hut" x="150" y="368" width="52" height="52" opacity=".75"/>
+            <use href="#hut" x="300" y="346" width="76" height="76" opacity=".95"/>
+            <use href="#hut" x="470" y="372" width="58" height="58" opacity=".8"/>
+            <use href="#hut" x="610" y="348" width="72" height="72" opacity=".9"/>
+            <use href="#hut" x="770" y="370" width="54" height="54" opacity=".78"/>
+            <use href="#hut" x="900" y="344" width="80" height="80" opacity=".95"/>
+            <use href="#hut" x="1070" y="366" width="62" height="62" opacity=".84"/>
+          </g>
+        </svg>
+
+        <!-- Три крупных шалаша на переднем плане -->
+        <svg class="hut-horizon" viewBox="0 0 1200 280" preserveAspectRatio="xMidYMax slice">
+          <defs>
+            <linearGradient id="snow" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#ffffff" stop-opacity=".9"/>
+              <stop offset="1" stop-color="#b6c9d8" stop-opacity=".45"/>
+            </linearGradient>
+            <radialGradient id="fire" cx="50%" cy="70%" r="50%">
+              <stop offset="0" stop-color="#ffb45c" stop-opacity=".85"/>
+              <stop offset="1" stop-color="#ffb45c" stop-opacity="0"/>
+            </radialGradient>
+          </defs>
+          <path d="M0 250 Q300 210 600 242 T1200 226 L1200 280 L0 280 Z" fill="url(#snow)" opacity=".22"/>
+          <!-- Левый шалаш -->
+          <g transform="translate(250 95)">
+            <ellipse cx="65" cy="145" rx="80" ry="28" fill="url(#fire)"/>
+            <path d="M65 18 L130 150 Q65 162 0 150 Z" fill="#e9eef2"/>
+            <path d="M65 150 L52 150 L65 106 L78 150 Z" fill="#050507"/>
+            <path d="M65 150 L57 150 L65 122 L73 150 Z" fill="#ffb45c" opacity=".8"/>
+            <path d="M54 20 L76 -6 M76 20 L54 -6" stroke="#e9eef2" stroke-width="4" stroke-linecap="round"/>
+            <path d="M27 112 Q65 122 103 112 M40 78 Q65 86 90 78" stroke="#050507" stroke-width="2.5" fill="none" opacity=".4"/>
+            <path d="M65 -8 q-8 -18 2 -32 q10 -14 0 -28" stroke="#ffffff" stroke-width="3" fill="none" opacity=".28" stroke-linecap="round"/>
+          </g>
+          <!-- Центральный большой шалаш -->
+          <g transform="translate(520 52)">
+            <ellipse cx="80" cy="196" rx="100" ry="38" fill="url(#fire)"/>
+            <path d="M80 14 L162 198 Q80 212 -2 198 Z" fill="#ffffff"/>
+            <path d="M80 198 L64 198 L80 142 L96 198 Z" fill="#050507"/>
+            <path d="M80 198 L70 198 L80 162 L90 198 Z" fill="#ffb45c" opacity=".85"/>
+            <path d="M68 16 L92 -12 M92 16 L68 -12" stroke="#ffffff" stroke-width="4.5" stroke-linecap="round"/>
+            <path d="M36 152 Q80 164 124 152 M52 108 Q80 117 108 108 M64 66 Q80 72 96 66" stroke="#050507" stroke-width="2.6" fill="none" opacity=".35"/>
+            <path d="M80 -14 q-10 -22 3 -40 q12 -16 1 -34" stroke="#ffffff" stroke-width="3.5" fill="none" opacity=".3" stroke-linecap="round"/>
+          </g>
+          <!-- Правый шалаш -->
+          <g transform="translate(875 110)">
+            <ellipse cx="60" cy="136" rx="72" ry="26" fill="url(#fire)"/>
+            <path d="M60 16 L124 142 Q60 154 -4 142 Z" fill="#dfe7ec"/>
+            <path d="M60 142 L48 142 L60 100 L72 142 Z" fill="#050507"/>
+            <path d="M60 142 L53 142 L60 116 L67 142 Z" fill="#ffb45c" opacity=".8"/>
+            <path d="M50 18 L70 -6 M70 18 L50 -6" stroke="#dfe7ec" stroke-width="3.6" stroke-linecap="round"/>
+            <path d="M25 104 Q60 114 95 104 M38 72 Q60 80 82 72" stroke="#050507" stroke-width="2.3" fill="none" opacity=".4"/>
+          </g>
+        </svg>
+      </div>
+
+      <div class="container hero-inner">
+        <p class="micro-label">Школьный проект · Республика Саха (Якутия)</p>
+        <h1 id="hero-title">ЯКУТЫ <span>(саха)</span></h1>
+        <p class="hero-lead">Народ Севера: шалаши и урасы, морозы и солнце Ысыаха, обычаи, которые живут сегодня.</p>
+        <a class="scroll-circle" href="#culture" aria-label="Перейти к темам: Новый год, обычаи и культура">↓</a>
+      </div>
+    </section>
+
+    <!-- Три главные карточки -->
+    <section class="section section-works" id="culture" aria-labelledby="culture-title">
+      <div class="container">
+        <div class="section-head head-split">
+          <div>
+            <p class="micro-label">01 / Главные темы</p>
+            <h2 id="culture-title">Новый год, обычаи<br>и культура</h2>
+          </div>
+          <p class="section-intro">Три карточки о том, как саха встречают год, что берегут в традициях и чем гордятся.</p>
+        </div>
+
+        <div class="grid grid-3 works-grid">
+          <article class="work-card">
+            <div class="work-art art-newyear" aria-hidden="true">
+              <svg viewBox="0 0 400 240" preserveAspectRatio="xMidYMid slice">
+                <defs>
+                  <radialGradient id="glow1" cx="50%" cy="55%" r="65%">
+                    <stop offset="0" stop-color="#6c4dd6" stop-opacity=".55"/>
+                    <stop offset="1" stop-color="#0a0814" stop-opacity="0"/>
+                  </radialGradient>
+                </defs>
+                <rect width="400" height="240" fill="#0b0913"/>
+                <rect width="400" height="240" fill="url(#glow1)"/>
+                <path d="M0 130 Q100 95 200 125 T400 105" stroke="#a78bfa" stroke-width="18" fill="none" opacity=".18"/>
+                <path d="M0 155 Q120 120 220 148 T400 132" stroke="#c4b5fd" stroke-width="10" fill="none" opacity=".16"/>
+                <g fill="#ffffff" opacity=".8">
+                  <circle cx="48" cy="34" r="1.5"/><circle cx="118" cy="58" r="2"/><circle cx="196" cy="28" r="1.4"/>
+                  <circle cx="272" cy="52" r="1.8"/><circle cx="340" cy="30" r="1.5"/><circle cx="372" cy="78" r="1.2"/>
+                </g>
+                <path d="M0 208 Q200 178 400 206 L400 240 L0 240 Z" fill="#ffffff" opacity=".14"/>
+                <g transform="translate(152 96)">
+                  <ellipse cx="48" cy="112" rx="62" ry="18" fill="#a78bfa" opacity=".25"/>
+                  <path d="M48 8 L98 112 Q48 122 -2 112 Z" fill="#f4f1ff"/>
+                  <path d="M48 112 L37 112 L48 76 L59 112 Z" fill="#0b0913"/>
+                  <path d="M48 112 L42 112 L48 90 L54 112 Z" fill="#ffd08a"/>
+                  <path d="M38 10 L58 -8 M58 10 L38 -8" stroke="#f4f1ff" stroke-width="3" stroke-linecap="round"/>
+                </g>
+              </svg>
+            </div>
+            <div class="work-body">
+              <div class="work-top"><span class="work-num">01</span><span class="work-tag">Праздник</span></div>
+              <h3>Новый год</h3>
+              <p>Традиционный год саха открывается летним Ысыахом — встречей солнца, хороводом осохай и кумысом. Зимой же Якутия встречает Новый год в морозных огнях и снегу, собирая семью за праздничным столом.</p>
+              <span class="work-arrow" aria-hidden="true">↗</span>
+            </div>
+          </article>
+
+          <article class="work-card">
+            <div class="work-art art-customs" aria-hidden="true">
+              <svg viewBox="0 0 400 240" preserveAspectRatio="xMidYMid slice">
+                <defs>
+                  <radialGradient id="glow2" cx="50%" cy="50%" r="60%">
+                    <stop offset="0" stop-color="#b8c6d9" stop-opacity=".35"/>
+                    <stop offset="1" stop-color="#0b0c10" stop-opacity="0"/>
+                  </radialGradient>
+                </defs>
+                <rect width="400" height="240" fill="#0c0d11"/>
+                <rect width="400" height="240" fill="url(#glow2)"/>
+                <g transform="translate(200 120)" fill="none" stroke="#e8edf5">
+                  <circle r="78" stroke-width="1.4" opacity=".55"/>
+                  <circle r="60" stroke-width="1" opacity=".35"/>
+                  <g opacity=".85">
+                    <path d="M0 -78 L10 -64 L0 -50 L-10 -64 Z" fill="#e8edf5" stroke="none"/>
+                    <path d="M0 78 L10 64 L0 50 L-10 64 Z" fill="#e8edf5" stroke="none"/>
+                    <path d="M-78 0 L-64 10 L-50 0 L-64 -10 Z" fill="#e8edf5" stroke="none"/>
+                    <path d="M78 0 L64 10 L50 0 L64 -10 Z" fill="#e8edf5" stroke="none"/>
+                    <path d="M55 -55 L62 -40 L55 -28 L40 -40 Z" fill="#e8edf5" stroke="none" opacity=".65"/>
+                    <path d="M-55 55 L-40 62 L-28 55 L-40 40 Z" fill="#e8edf5" stroke="none" opacity=".65"/>
+                    <path d="M-55 -55 L-40 -62 L-28 -55 L-40 -40 Z" fill="#e8edf5" stroke="none" opacity=".65"/>
+                    <path d="M55 55 L40 62 L28 55 L40 40 Z" fill="#e8edf5" stroke="none" opacity=".65"/>
+                  </g>
+                  <path d="M-34 8 Q0 26 34 8 L26 30 Q0 42 -26 30 Z" fill="#dfe6f0" stroke="none" opacity=".9"/>
+                  <path d="M-12 36 H12 M0 42 V48" stroke-width="2" opacity=".7"/>
+                  <path d="M-12 -6 Q-16 -18 -10 -28 M0 -10 Q-4 -22 2 -32 M12 -6 Q8 -18 14 -28" stroke-width="1.6" opacity=".55"/>
+                </g>
+              </svg>
+            </div>
+            <div class="work-body">
+              <div class="work-top"><span class="work-num">02</span><span class="work-tag">Традиции</span></div>
+              <h3>Обычаи</h3>
+              <p>Гостеприимство и уважение к старшим, обряд окропления на Ысыахе, круговой танец осохай, перетягивание палки и угощение кумысом — обычаи, связывающие человека с семьёй и природой.</p>
+              <span class="work-arrow" aria-hidden="true">↗</span>
+            </div>
+          </article>
+
+          <article class="work-card work-card-last">
+            <div class="work-art art-culture" aria-hidden="true">
+              <svg viewBox="0 0 400 240" preserveAspectRatio="xMidYMid slice">
+                <defs>
+                  <radialGradient id="glow3" cx="50%" cy="60%" r="65%">
+                    <stop offset="0" stop-color="#c95532" stop-opacity=".45"/>
+                    <stop offset="1" stop-color="#120a08" stop-opacity="0"/>
+                  </radialGradient>
+                </defs>
+                <rect width="400" height="240" fill="#120b0a"/>
+                <rect width="400" height="240" fill="url(#glow3)"/>
+                <path d="M0 200 L400 200" stroke="#f1b18c" stroke-width="1" opacity=".3"/>
+                <path d="M0 214 L400 214" stroke="#f1b18c" stroke-width="1" opacity=".16"/>
+                <!--Хомус (якутская гармоника) и строки Олонхо -->
+                <g transform="translate(160 62) rotate(-18)" fill="none" stroke="#f6ded0">
+                  <path d="M0 0 Q40 -18 84 0 L84 96 Q42 82 0 96 Z" stroke-width="3" opacity=".9"/>
+                  <path d="M20 24 L64 24 M20 44 L64 44 M20 64 L64 64" stroke-width="2" opacity=".5"/>
+                  <path d="M42 -2 L42 -34" stroke-width="3"/>
+                  <path d="M34 -34 L50 -34" stroke-width="3" stroke-linecap="round"/>
+                </g>
+                <g stroke="#f6ded0" opacity=".35" stroke-width="2">
+                  <path d="M270 86 H360 M270 104 H344 M270 122 H356 M270 140 H330"/>
+                </g>
+              </svg>
+            </div>
+            <div class="work-body">
+              <div class="work-top"><span class="work-num">03</span><span class="work-tag">Наследие</span></div>
+              <h3>Культура</h3>
+              <p>Героический эпос «Олонхо» (ЮНЕСКО, 2005), якутский язык, звуки хомуса, узорный орнамент и литература Платона Ойунского — культурное достояние народа саха.</p>
+              <a class="site-link" href="https://lopt914.github.io/notion-project/" target="_blank" rel="noopener noreferrer">
+                Мой сайт <span aria-hidden="true">↗</span>
+              </a>
+              <span class="work-arrow" aria-hidden="true">↗</span>
+            </div>
+          </article>
+        </div>
+
+        <div class="card quote-card">
+          <blockquote>
+            <p>«Олонхо — это не просто сказка: это память народа о его прошлом, нравах и мечте о доблести».</p>
+            <footer>По материалам о якутском фольклоре</footer>
+          </blockquote>
+        </div>
+
+        <div class="people">
+          <p class="micro-label">Имена, которые стоит знать</p>
+          <div class="grid grid-2">
+            <article class="card person-card"><h4>Платон Ойунский</h4><p>Писатель, поэт и общественный деятель, один из основоположников якутской литературы и собиратель Олонхо.</p></article>
+            <article class="card person-card"><h4>Алексей Кулаковский</h4><p>Этнограф, краевед и просветитель, автор первых научных описаний быта и культуры саха.</p></article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="about" aria-labelledby="about-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="micro-label">02 / Знакомство</p>
+          <h2 id="about-title">Кто такие якуты?</h2>
+        </div>
+        <div class="grid grid-2">
+          <div class="card prose">
+            <p><strong>Якуты</strong> — тюркоязычный народ, живущий главным образом в Республике Саха (Якутия) на северо-востоке России. Самоназвание народа — <strong>саха</strong> (мн. ч. <em>сахалар</em>); слово «якут» пришло в русский язык от эвенков и закрепилось в официальной практике.</p>
+            <p>Саха — один из крупнейших коренных народов Севера России. По распространённой гипотезе, его формирование связано с переселением тюркоязычных групп в бассейн реки Лены и их взаимодействием с местным населением — эвенками, эвенами и юкагирами.</p>
+            <p>Якутский язык (<em>саха тыла</em>) относится к тюркской языковой семье и является одним из государственных языков Республики Саха. Письменность существует на основе кириллицы с дополнительными буквами для специфических звуков.</p>
+          </div>
+          <div class="card fact-card">
+            <h3>Коротко о народе</h3>
+            <dl class="fact-list">
+              <div><dt>Самоназвание</dt><dd>саха (мн. ч. — сахалар)</dd></div>
+              <div><dt>Язык</dt><dd>якутский (тюркская языковая семья)</dd></div>
+              <div><dt>Регион</dt><dd>Республика Саха (Якутия), столица — Якутск</dd></div>
+              <div><dt>Численность</dt><dd>≈478 тыс. человек (перепись 2021 г., Россия)</dd></div>
+              <div><dt>Реки</dt><dd>Лена, Алдан, Вилюй, Яна, Индигирка, Колыма</dd></div>
+              <div><dt>Главный праздник</dt><dd>Ысыах — летняя встреча нового года и солнца</dd></div>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="history" aria-labelledby="history-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="micro-label">03 / Прошлое</p>
+          <h2 id="history-title">История в нескольких вехах</h2>
+        </div>
+        <ol class="timeline">
+          <li><span class="timeline-year">XIV–XV вв.</span><h3>Формирование народа</h3><p>По распространённой гипотезе, тюркоязычные группы оседают в долине Лены, взаимодействуя с местным населением и осваивая северные просторы.</p></li>
+          <li><span class="timeline-year">XVII в.</span><h3>Вхождение в состав России</h3><p>Постепенно появляются русские остроги (Ленский, Якутский); устанавливаются торговые связи, якуты платят ясак.</p></li>
+          <li><span class="timeline-year">XIX в.</span><h3>Просвещение и литература</h3><p>Продолжают распространяться грамотность и православие, формируется якутская интеллигенция, записываются образцы фольклора.</p></li>
+          <li><span class="timeline-year">1922</span><h3>Республика</h3><p>Образована Якутская АССР в составе РСФСР, позже преобразованная в Республику Саха (Якутия) в составе России.</p></li>
+          <li><span class="timeline-year">2005</span><h3>Мировое признание</h3><p>ЮНЕСКО объявляет якутский героический эпос «Олонхо» нематериальным наследием человечества.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="life" aria-labelledby="life-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="micro-label">04 / Традиции</p>
+          <h2 id="life-title">Быт, жилище и занятия</h2>
+          <p class="section-intro">Уклад жизни саха сложился в условиях резко континентального климата и привязан к сезонным циклам природы.</p>
+        </div>
+        <div class="tabs" role="tablist" aria-label="Темы о традиционном быте" aria-orientation="horizontal">
+          <button class="tab is-active" role="tab" id="tab-home" aria-selected="true" aria-controls="panel-home" tabindex="0" type="button">Жилище</button>
+          <button class="tab" role="tab" id="tab-economy" aria-selected="false" aria-controls="panel-economy" tabindex="-1" type="button">Хозяйство</button>
+          <button class="tab" role="tab" id="tab-clothes" aria-selected="false" aria-controls="panel-clothes" tabindex="-1" type="button">Одежда и еда</button>
+        </div>
+        <div class="tab-panels">
+          <div class="card tab-panel is-active" role="tabpanel" id="panel-home" aria-labelledby="tab-home" tabindex="0">
+            <h3>Балаган и ураса</h3>
+            <p>Основным зимним жилищем служил <strong>балаган</strong> — бревенчатая полуземлянка с земляной крышей, хорошо удерживавшая тепло. Летом переезжали в <strong>урасу</strong> — лёгкую коническую постройку из жердей, покрытую берестой. В центре размещался очаг, дым выходил через верхнее отверстие.</p>
+          </div>
+          <div class="card tab-panel" role="tabpanel" id="panel-economy" aria-labelledby="tab-economy" tabindex="0" hidden>
+            <h3>Скот, кони и олени</h3>
+            <p>Основа традиционного хозяйства южных и центральных районов — <strong>крупный рогатый скот</strong> (выведена выносливая якутская порода) и коневодство. На севере разводили <strong>оленей</strong>. Дополняли хозяйство охота на пушного зверя, рыбная ловля и сбор дикоросов: ягод, орехов, трав.</p>
+          </div>
+          <div class="card tab-panel" role="tabpanel" id="panel-clothes" aria-labelledby="tab-clothes" tabindex="0" hidden>
+            <h3>Мех, кожа и угощения</h3>
+            <p>Шили меховые тулупы, шапки и рукавицы, кожаные сапоги с мягкой подошвой; пояс украшали орнаментом. Из кобыльего молока готовили <strong>кумыс</strong>, из коровьего — масло и сыр, из мяса и рыбы — заготовки впрок. Праздничный стол и сегодня редко обходится без угощения гостей.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="nature" aria-labelledby="nature-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="micro-label">05 / География</p>
+          <h2 id="nature-title">Большой и холодный край</h2>
+        </div>
+        <div class="grid grid-2">
+          <div class="card prose">
+            <p>Республика Саха (Якутия) — крупнейший субъект Российской Федерации: её площадь — около 3,1 млн км². Здесь текут Лена, Алдан, Вилюй и другие большие реки, раскинулись тайга, тундра и горные хребты Верхоянского и Черского.</p>
+            <p>Климат резко континентальный: зимой морозы достигают −50 °C и ниже, а летом бывает жарко. Оймякон и Верхоянск считаются одними из полюсов холода Северного полушария. Почти вся территория лежит в зоне <strong>вечной мерзлоты</strong>, а летом в северных районах царит полярный день, сменяющийся полярной ночью.</p>
+            <p>Якутия богата природными ресурсами: алмазами, золотом, углём и газом. На реке Лене расположен природный парк <strong>«Ленские столбы»</strong> — объект Всемирного наследия ЮНЕСКО с 2012 года.</p>
+          </div>
+          <div class="card quick-facts">
+            <h3>Удивительные факты</h3>
+            <ul class="check-list">
+              <li>Якутск — один из самых холодных крупных городов мира: зимой здесь бывает ниже −40 °C.</li>
+              <li>Якутский язык относится к тюркской языковой семье, хотя на нём говорят далеко на северо-востоке от большинства других тюркских языков.</li>
+              <li>В традициях саха цикл года открывается летним Ысыахом, а не зимним праздником.</li>
+              <li>«Ленские столбы» — причудливые скалы высотой до 220 метров над уровнем Лены.</li>
+              <li>В якутском языке много слов для описания снега, мороза и состояния погоды.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="quiz" aria-labelledby="quiz-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="micro-label">06 / Проверь себя</p>
+          <h2 id="quiz-title">Мини-викторина о якутах</h2>
+          <p class="section-intro">Пять вопросов по материалам сайта. Выбери один правильный ответ в каждом вопросе.</p>
+        </div>
+        <form class="card quiz" id="quiz-form" novalidate>
+          <fieldset class="question" data-answer="2">
+            <legend>1. Как якуты называют себя сами?</legend>
+            <label><input type="radio" name="q1" value="1"> эвенки</label>
+            <label><input type="radio" name="q1" value="2"> саха</label>
+            <label><input type="radio" name="q1" value="3"> юкагиры</label>
+          </fieldset>
+          <fieldset class="question" data-answer="1">
+            <legend>2. К какой языковой семье принадлежит якутский язык?</legend>
+            <label><input type="radio" name="q2" value="1"> тюркской</label>
+            <label><input type="radio" name="q2" value="2"> славянской</label>
+            <label><input type="radio" name="q2" value="3"> финно-угорской</label>
+          </fieldset>
+          <fieldset class="question" data-answer="3">
+            <legend>3. Как назывался летний праздник встречи солнца и нового года?</legend>
+            <label><input type="radio" name="q3" value="1"> Масленица</label>
+            <label><input type="radio" name="q3" value="2"> Купала</label>
+            <label><input type="radio" name="q3" value="3"> Ысыах</label>
+          </fieldset>
+          <fieldset class="question" data-answer="2">
+            <legend>4. Что такое Олонхо?</legend>
+            <label><input type="radio" name="q4" value="1"> зимнее жилище</label>
+            <label><input type="radio" name="q4" value="2"> героический эпос</label>
+            <label><input type="radio" name="q4" value="3"> музыкальный инструмент</label>
+          </fieldset>
+          <fieldset class="question" data-answer="1">
+            <legend>5. Какое животное разводили саха в основе традиционного хозяйства?</legend>
+            <label><input type="radio" name="q5" value="1"> крупный рогатый скот</label>
+            <label><input type="radio" name="q5" value="2"> верблюды</label>
+            <label><input type="radio" name="q5" value="3"> овцы</label>
+          </fieldset>
+          <div class="quiz-actions">
+            <button class="btn btn-primary" type="submit">Показать результат</button>
+            <button class="btn btn-ghost" type="reset">Сбросить</button>
+          </div>
+          <p class="quiz-result" id="quiz-result" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <p class="micro-label">Якуты (саха) · школьный проект</p>
+        <p class="footer-note">Материалы подготовлены для учебной презентации. Источники: энциклопедические статьи о народе саха, материалы ЮНЕСКО об эпосе «Олонхо» (2005) и парке «Ленские столбы» (2012), данные переписи 2021 года.</p>
+      </div>
+      <a class="footer-link" href="https://lopt914.github.io/notion-project/" target="_blank" rel="noopener noreferrer">Мой сайт ↗</a>
+    </div>
+  </footer>
+
+  <button class="floating-top" type="button" aria-label="Вернуться к началу страницы" hidden>↑</button>
+</body>
+</html>
